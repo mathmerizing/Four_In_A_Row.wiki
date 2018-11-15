@@ -1,4 +1,4 @@
-# Connect_Four <br>
+# Four In A Row <br>
 
 ## An overview of Main.java
 ![](https://github.com/mathmerizing/Connect_Four/blob/master/documentation/Main.png) <br>
